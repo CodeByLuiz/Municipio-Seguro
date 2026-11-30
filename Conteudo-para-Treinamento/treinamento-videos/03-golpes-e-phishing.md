@@ -15,7 +15,7 @@
 ## Vídeos e materiais
 
 1. **CERT.br — Cartilha de Segurança para Internet.** [Acessar a cartilha](https://cartilha.cert.br/). Consulte os capítulos sobre golpes, fraudes, códigos maliciosos e e-mails.
-2. **ANPD — 1 Minuto para Proteção de Dados: Desconfie de anexos em e-mail.** [Localizar no canal oficial da ANPD](https://www.youtube.com/@anpdgov).
+2. **ANPD — 1 Minuto para Proteção de Dados: Desconfie de anexos em e-mail.** [Assistir ao vídeo](https://www.youtube.com/watch?v=mSQT4CGYW9Y&list=PLAmCt4JB6jOk&index=14).
 3. **Curso em Vídeo — Curso de Segurança da Informação.** [Acessar a aula de cuidados com senhas](https://www.youtube.com/watch?v=whSgBpNyr2c) e navegar pela série para conteúdos introdutórios relacionados à Cartilha do CERT.br.
 4. **SaferNet Brasil.** [Portal institucional](https://www.safernet.org.br/), com conteúdos de orientação sobre segurança e cidadania digital.
 

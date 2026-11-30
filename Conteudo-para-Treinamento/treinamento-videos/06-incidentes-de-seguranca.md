@@ -25,8 +25,8 @@
 
 ## Vídeos e materiais
 
-1. **ANPD — 1 Minuto para Proteção de Dados: Cada um faz a diferença.** [Localizar no canal oficial da ANPD](https://www.youtube.com/@anpdgov).
-2. **ANPD — 1 Minuto para Proteção de Dados: Responsabilidade.** [Localizar no canal oficial da ANPD](https://www.youtube.com/@anpdgov).
+1. **ANPD — 1 Minuto para Proteção de Dados: Cada um faz a diferença.** [Assistir ao vídeo](https://www.youtube.com/watch?v=T8fZ0I4Pm3k&list=PLAmCt4JB6jOk&index=1).
+2. **ANPD — 1 Minuto para Proteção de Dados: Responsabilidade.** [Assistir ao vídeo](https://www.youtube.com/watch?v=Oew4Ca-c2LQ&list=PLAmCt4JB6jOk&index=5).
 3. **CERT.br — Cartilha de Segurança para Internet.** [Acessar a cartilha](https://cartilha.cert.br/), especialmente as orientações sobre incidentes, golpes e códigos maliciosos.
 4. **ANPD — portal institucional.** [Consultar orientações oficiais](https://www.gov.br/anpd/pt-br), inclusive materiais sobre comunicação de incidentes envolvendo dados pessoais.
 

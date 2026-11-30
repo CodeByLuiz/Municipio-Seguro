@@ -14,12 +14,10 @@
 
 ## Vídeos e materiais
 
-1. **ANPD — 1 Minuto para Proteção de Dados: Cuidado com senhas.** [Localizar no canal oficial da ANPD](https://www.youtube.com/@anpdgov).
-2. **ANPD — 1 Minuto para Proteção de Dados: Bloqueie seu computador.** [Localizar no canal oficial da ANPD](https://www.youtube.com/@anpdgov).
+1. **ANPD — 1 Minuto para Proteção de Dados: Cuidado com senhas.** [Assistir ao vídeo](https://www.youtube.com/watch?v=2OaOR4SSxTE&list=PLAmCt4JB6jOk&index=23).
+2. **ANPD — 1 Minuto para Proteção de Dados: Bloqueie seu computador.** [Assistir ao vídeo](https://www.youtube.com/watch?v=yvigBWB-hJk&list=PLAmCt4JB6jOk&index=24).
 3. **Curso em Vídeo — Cuidados com as Senhas (Segurança da Informação, módulo 01).** [Assistir ao vídeo](https://www.youtube.com/watch?v=whSgBpNyr2c). A aula aborda cuidados, escolhas e gerenciamento de senhas; é um complemento educacional baseado na Cartilha do CERT.br.
 4. **CERT.br — Cartilha de Segurança para Internet.** [Consultar a cartilha](https://cartilha.cert.br/), especialmente os tópicos sobre contas e senhas.
-
-> Os vídeos curtos da ANPD estão listados no canal institucional; use o título exato para localizar cada episódio, pois a plataforma pode reorganizar a listagem.
 
 ## Atividade rápida
 

@@ -13,7 +13,7 @@
 
 ## Vídeos e materiais
 
-1. **ANPD — 1 Minuto para Proteção de Dados: Apresentação** (vídeo curto). [Localizar no canal oficial da ANPD](https://www.youtube.com/@anpdgov). A série apresenta situações cotidianas de proteção de dados.
+1. **ANPD — 1 Minuto para Proteção de Dados: Apresentação** (vídeo curto). [Assistir no YouTube](https://www.youtube.com/watch?v=XmfFkEtSytQ&list=PLAmCt4JB6jOk&index=26). A série apresenta situações cotidianas de proteção de dados.
 2. **CERT.br — Cartilha de Segurança para Internet.** [Acessar a cartilha](https://cartilha.cert.br/). Material de referência gratuito para explicar ameaças e boas práticas em linguagem acessível.
 3. **Curso em Vídeo — Curso de Segurança da Informação, módulo 1: Cuidados com as senhas.** [Assistir no YouTube](https://www.youtube.com/watch?v=whSgBpNyr2c). Embora a aula específica trate de senhas, ela integra um curso introdutório baseado na Cartilha do CERT.br.
 

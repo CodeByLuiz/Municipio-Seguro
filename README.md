@@ -95,6 +95,3 @@ Este repositório reúne materiais de caráter informativo e educacional, produz
 
 Projeto produzido pelos alunos **Luiz André Almeida dos Santos** e **Pedro de Oliveira Pelegrino**, da Fatec Araraquara (Centro Paula Souza).
 
-## Licença
-
-Defina aqui a licença do repositório (por exemplo, uma licença Creative Commons para os documentos) e inclua o arquivo `LICENSE` na raiz do projeto.

@@ -1,124 +1,46 @@
-# Município Seguro
+# Casos de Uso — Município Seguro
 
-**Segurança da Informação para Municípios Brasileiros**
+Esta pasta reúne exemplos práticos de aplicação das diretrizes do **Modelo de Política Municipal de Segurança da Informação (PMSI)** do projeto Município Seguro.
 
-O Município Seguro é um projeto aberto que busca desenvolver materiais para ajudar as prefeituras brasileiras a proteger suas informações, seus sistemas e os dados dos cidadãos.
+Os casos foram elaborados para demonstrar como servidores, gestores, equipes de tecnologia da informação, responsáveis pela segurança da informação, encarregados e fornecedores podem agir em situações comuns da administração municipal.
 
-A proposta é reunir conhecimento técnico e orientação prática em documentos que possam ser compreendidos e utilizados por diferentes pessoas: profissionais de tecnologia, gestores públicos, servidores municipais e cidadãos.
+> **Importante:** estes documentos são materiais orientativos e exemplos de aplicação. Não substituem a Política Municipal de Segurança da Informação, normas complementares, procedimentos internos, análise jurídica ou decisões da administração municipal. Antes de utilizá-los, a prefeitura deve adaptar nomes de setores, responsáveis, canais de comunicação, sistemas, contratos e prazos à sua realidade.
 
-Afinal, a segurança da informação não diz respeito apenas aos computadores de uma prefeitura. Ela também envolve a proteção dos dados da população e a continuidade dos serviços públicos.
+## Casos disponíveis
 
-## Sobre o projeto
+| Arquivo | Tema | Artigos de referência da PMSI |
+|---|---|---|
+| [01 — Entrada, mudança de função e desligamento](01-entrada-mudanca-e-desligamento-de-servidores.md) | Ciclo de vida das contas e permissões | Arts. 12, 15, 19, 28–35 e 123 |
+| [02 — Solicitação e proteção de contas e senhas](02-solicitacao-e-protecao-de-contas-e-senhas.md) | Criação de conta, senha comprometida e autenticação | Arts. 19–27 e 28–36 |
+| [03 — Recebimento de mensagem suspeita (phishing)](03-mensagem-suspeita-phishing.md) | Reconhecimento e comunicação de golpe | Arts. 46–50, 126–130 e 120–125 |
+| [04 — Suspeita de incidente em equipamento ou sistema](04-suspeita-de-incidente-em-equipamento-ou-sistema.md) | Comunicação, contenção, preservação de evidências e recuperação | Arts. 126–141 |
+| [05 — Compartilhamento de dados pessoais](05-compartilhamento-de-dados-pessoais.md) | Compartilhamento entre setores, órgãos ou terceiros | Arts. 61–70 e 71–79 |
+| [06 — Falha de sistema e recuperação por backup](06-falha-de-sistema-e-recuperacao-por-backup.md) | Cópias de segurança e restauração | Arts. 80–87, 134–141 e 142–148 |
+| [07 — Acesso de fornecedor para suporte técnico](07-acesso-de-fornecedor-para-suporte-tecnico.md) | Acesso temporário, individual e monitorado | Arts. 14, 16, 31, 110–119 |
+| [08 — Perda ou roubo de equipamento ou mídia](08-perda-ou-roubo-de-equipamento-ou-midia.md) | Comunicação de perda, avaliação de exposição e medidas | Arts. 45, 54–60, 107, 126–133 |
 
-Prefeituras lidam diariamente com informações pessoais, registros de saúde, dados escolares, informações financeiras e diversos outros dados necessários para atender à população.
+## Como utilizar
 
-Essas informações precisam ser utilizadas com responsabilidade e protegidas contra acessos indevidos, perdas, vazamentos e outros problemas que possam prejudicar os cidadãos ou interromper serviços públicos.
+1. Consulte o artigo da PMSI indicado em cada caso.
+2. Identifique os setores e responsáveis equivalentes na estrutura do município.
+3. Substitua os campos entre colchetes, como `[CANAL DE INCIDENTES]`, pelos dados oficiais.
+4. Confirme se os sistemas, contratos e recursos mencionados existem e estão aprovados.
+5. Ajuste o procedimento com o setor responsável pela tecnologia da informação, o responsável pela segurança da informação, o encarregado e a assessoria jurídica, conforme o assunto.
+6. Mantenha os procedimentos locais atualizados e divulgue-os aos servidores e prestadores envolvidos.
 
-O Município Seguro surgiu com a proposta de organizar orientações e boas práticas que ajudem os municípios a lidar com esses desafios.
+## Estrutura dos casos
 
-O projeto está sendo desenvolvido de forma colaborativa e pretende receber contribuições de estudantes, profissionais de Segurança da Informação, profissionais de TI e pessoas interessadas no assunto.
+Cada documento apresenta:
+- cenário;
+- objetivo;
+- pessoas e áreas envolvidas;
+- fluxo de atuação;
+- resultado esperado;
+- relação com a PMSI;
+- pontos que precisam ser adaptados pelo município.
 
-## O que você encontra aqui?
+## Como contribuir
 
-Atualmente, o repositório está organizado em duas áreas principais.
+Contribuições podem incluir correções, sugestões de clareza, novos cenários e melhorias de acessibilidade. Consulte o `CONTRIBUTING.md` na raiz do repositório para conhecer o processo de contribuição.
 
-### 1. Política de Segurança da Informação
-
-[Pasta: Politica-de-Seguranca-da-informacao](./Politica-de-Seguranca-da-informacao/)
-
-Esta área reúne o modelo de **Política Municipal de Segurança da Informação (PMSI)**.
-
-O documento apresenta orientações e regras para ajudar uma prefeitura a organizar a proteção de suas informações e seus recursos tecnológicos.
-
-Entre os assuntos abordados estão:
-
-- Responsabilidades da administração e dos servidores;
-- Proteção de dados e controle de acesso;
-- Segurança de computadores, sistemas e redes;
-- Gestão de riscos;
-- Cópias de segurança e recuperação de informações;
-- Proteção de serviços digitais;
-- Segurança de fornecedores;
-- Prevenção e resposta a incidentes;
-- Privacidade e proteção de dados pessoais.
-
-O objetivo é oferecer uma referência que possa ser estudada, discutida e adaptada à realidade de cada município.
-
-### 2. Conteúdo para Treinamento
-
-[Pasta: Conteudo-para-Treinamento](./Conteudo-para-Treinamento/)
-
-Esta área reúne materiais educativos relacionados à Segurança da Informação.
-
-A intenção é apresentar assuntos que normalmente são tratados de maneira técnica em uma linguagem mais simples e próxima da realidade das pessoas.
-
-Os materiais podem ser utilizados para orientar servidores públicos, conscientizar cidadãos e apoiar iniciativas de treinamento dentro das prefeituras.
-
-A proposta também inclui explicar como a administração deve cuidar das informações da população, quais são os direitos dos cidadãos e quais cuidados fazem parte do dia a dia dos serviços públicos.
-
-## Para quem é o projeto?
-
-O Município Seguro é destinado a pessoas e instituições interessadas em melhorar a segurança da informação na administração pública municipal.
-
-Isso inclui:
-
-- Profissionais de Segurança da Informação e de TI;
-- Estudantes e pesquisadores;
-- Servidores e gestores públicos;
-- Prefeituras e demais órgãos municipais;
-- Cidadãos interessados em conhecer seus direitos e acompanhar a proteção de seus dados.
-
-Não é necessário ter conhecimento técnico para acompanhar todos os materiais. A proposta é justamente tornar o assunto mais acessível.
-
-## Como o projeto está sendo desenvolvido?
-
-O Município Seguro está em desenvolvimento. Os documentos publicados são versões de trabalho e podem passar por revisões, correções e melhorias.
-
-A construção do projeto considera referências técnicas, legislação brasileira e boas práticas de Segurança da Informação.
-
-Entre as referências utilizadas estão a Lei Geral de Proteção de Dados (LGPD), a Lei de Acesso à Informação (LAI), normas técnicas e publicações de instituições reconhecidas na área.
-
-As recomendações técnicas e as obrigações legais são tratadas de forma distinta. Nem toda boa prática representa uma exigência prevista em lei.
-
-**Importante:** a política disponibilizada neste repositório é um modelo de referência. Sua publicação não significa que tenha sido aprovada ou adotada por qualquer prefeitura. Cada município precisa avaliar, adaptar e aprovar formalmente suas próprias regras, considerando sua estrutura, suas competências e a legislação aplicável.
-
-## Como contribuir?
-
-O projeto está aberto a sugestões e contribuições.
-
-Se você encontrou um erro, identificou uma informação desatualizada ou acredita que determinado assunto precisa ser melhor explicado, sua participação é bem-vinda.
-
-Você pode contribuir de diferentes maneiras:
-
-- Sugerindo melhorias nos documentos;
-- Apontando erros técnicos ou jurídicos;
-- Indicando referências e materiais confiáveis;
-- Propondo novos temas para treinamento;
-- Compartilhando experiências da administração pública;
-- Enviando alterações por meio de um Pull Request.
-
-Toda contribuição será avaliada antes de ser incorporada ao projeto.
-
-## Próximos passos
-
-O projeto pretende crescer gradualmente, sem perder sua proposta inicial de oferecer materiais úteis e acessíveis.
-
-Algumas possibilidades para as próximas etapas são:
-
-- Ampliação e revisão da Política Municipal de Segurança da Informação;
-- Desenvolvimento de materiais de treinamento para servidores;
-- Produção de conteúdos educativos para a população;
-- Guias práticos para profissionais de TI;
-- Materiais de apoio para gestores municipais;
-- Modelos de procedimentos e orientações complementares;
-- Revisão contínua das referências técnicas e legais.
-
-Novos conteúdos serão adicionados conforme o desenvolvimento do projeto.
-
-## Participe
-
-O Município Seguro é uma iniciativa em construção. Quanto mais pessoas contribuírem com conhecimento, experiência e sugestões, melhor poderão ser os materiais disponibilizados.
-
-Se você se interessa por Segurança da Informação, administração pública ou proteção de dados, fique à vontade para acompanhar o projeto e participar.
-
-**Segurança da informação também é responsabilidade de quem cuida dos serviços públicos e de quem utiliza esses serviços.**
+Ao propor uma alteração, indique o artigo da PMSI relacionado e evite inserir dados reais de cidadãos, servidores, credenciais, endereços internos, números de telefone ou detalhes que possam expor a infraestrutura de um município.
